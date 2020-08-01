@@ -1,4 +1,4 @@
-### 【Renderingが正常に終わらないときの対応方法】<br/>
+**【Renderingが正常に終わらないときの対応方法】**<br/>
 <p>
 どうも初期設定時のパスがまずいらしい…。<br/>
 環境変数でパスを変えれるので、それで対応可能。<br/>
@@ -19,6 +19,3 @@ https://medium.com/r21nomi-log/houdini%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83
 <br/>
 <br/>
 <br/>
-### 【Houdiniのパラメータエクスプレッション】<br/>
-https://www.sidefx.com/ja/docs/houdini/network/expressions.html
-
